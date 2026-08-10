@@ -1,7 +1,8 @@
 ---
 name: humanizer
 version: 3.0.0
-description: Use when editing or reviewing text that may sound AI-generated, robotic, or sterile — especially before publishing persona content, marketing copy, or LLM-assisted drafts. Grounded in detection research (Kobak et al. 2024, COLING 2025) and Wikipedia's WikiProject AI Cleanup. Modular: SKILL.md is the orchestrator; specific patterns and language overlays live in references/. English-tuned by default; load language-overlay-<lang>.md for other languages.
+description: "Use when editing or reviewing text that may sound AI-generated, robotic, or sterile — especially before publishing persona content, marketing copy, or LLM-assisted drafts. Grounded in detection research (Kobak et al. 2024, COLING 2025) and Wikipedia's WikiProject AI Cleanup. Modular: SKILL.md is the orchestrator; specific patterns and language overlays live in references/. English-tuned by default; load language-overlay-<lang>.md for other languages."
+authors: Fero Novak <https://feronovak.com> (fork of blader/humanizer by Siqi Chen, MIT)
 allowed-tools:
   - Read
   - Write

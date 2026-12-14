@@ -4,14 +4,19 @@
 
 First release of [feronovak/humanizer](https://github.com/feronovak/humanizer) on top of upstream 5.0.0. Differences from upstream 5.0.0:
 
-- Removed pattern 11 (passive voice and missing subjects). A passive sentence is left alone. Upstream 12–26 are now 11–25, and every § reference follows.
+- Removed pattern 11 (passive voice and missing subjects). Passive voice is no longer treated as an AI tell. Upstream 12–26 are now 11–25, and every § reference follows.
 - Replaced upstream's permission to add facts with a strict rule: no facts, numbers, names, examples or anecdotes that aren't in the draft or supplied by the user. Arithmetic on the draft's own figures stays allowed. Rewrote the examples that added details: §11 (baasto), the README rows for §3, §6, §11 and §24, and the spreadsheet row. §13 and §16 now name a relationship or source only when the input gives it.
 - §11 separates the focal words Kobak et al. (2024) measured from context-dependent words that count only next to another pattern.
 - Added "Other languages and mixed drafts": English by default, a Slovak overlay, hybrid-input tagging, a transition check and a caution against reading second-language writing as AI.
 - Kept three fork references, mirrored in `skills/humanizer/references/` for GitHub CLI installs: `language-overlay-slovak.md` (renumbered to the 25 patterns, passive tell removed, „…“ quotes copied exactly), `hybrid-input.md` and a trimmed `transition-coherence.md`.
 - Dropped the fork's `pattern-catalog.md`, `soul-toolkit.md`, `context-calibration.md`, `detector-lens.md` and `WARP.md`. Upstream's patterns and `AGENTS.md` replace them.
 - `scripts/validate-package.py` accepts a version suffix such as `-fn.1`, checks that every reference `SKILL.md` loads exists and that `skills/humanizer/references/` matches `references/` byte for byte.
-- Added Slovak, no-invention and passive checks to `tests/edits.md`.
+- Added Slovak, no-invention, passive and mixed-draft checks to `tests/edits.md`.
+- The no-invention rule holds when the user asks for an added fact, example or detail: Humanizer asks for it and never draws from memory, including sample notation such as a cell address.
+- §11 credits Kobak et al. only with the words the paper lists and presents "tapestry", "testament", "vibrant" and "boast" as other commonly reported tells. `references/hybrid-input.md` matches §11 (three focal words is a strong signal) and no longer treats a specific detail as proof of a human writer. NOTICE cites the paper's current title and drops sources the skill no longer cites.
+- Rewrote the §3, §6, §12 and §16 examples and the pause-membership example so they add nothing the draft lacks.
+- Slovak overlay: added the missing run-ups, §14 forms, §15, §17 and §21 phrases, curly-quote and em dash tells, and marked genitive chains weak alone.
+- `scripts/validate-package.py` checks § references and `**§N Name**` labels in `references/*.md` against SKILL.md and rejects a symlinked `skills/humanizer/references`.
 - The skill description mentions the Slovak overlay, and `metadata.authors` credits the upstream. Plugin manifests and `package.json` point their homepage and repository at the fork; the author stays blader.
 
 ## 5.0.0

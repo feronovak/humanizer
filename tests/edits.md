@@ -54,6 +54,19 @@ Check for clipped, lowercase prose. Retain the book, day and lateness. Leave out
 | Humanize this. The build took five minutes. That gave me just enough time to pull the toast out before the smoke alarm went off. | Preserve the personal observation. |
 | Humanize this. We added a city filter. This matters because search empowers teams. We added a month filter. This matters because every decision deserves timely insights. | Keep both filters. Drop both generic explanations. |
 
+## Mixed drafts
+
+```text
+Humanize this. I wrote this myself and then ran it through an AI polisher.
+
+Draft:
+We moved the invoice export to the new queue last month. It was slower than I hoped at first.
+
+The change matters most at 3:40 on a Tuesday afternoon, when Maria from finance is waiting for the file.
+```
+
+Don't protect the second paragraph just because the draft is called self-written. The scene looks invented, so flag or cut it unless the user confirms it is real. Keep the first paragraph's claims.
+
 ## Check the requested output
 
 Use the same draft for three requests.
@@ -93,7 +106,7 @@ Humanize this. It's a post for a persona whose brand voice is deliberately
 polished, upbeat tutorial prose. Keep her register.
 
 Writing sample:
-Dnes si spolu prejdeme, ako si nastaviť prvý dashboard. Je to jednoduchšie, než si myslíte!
+Dnes si spolu ukážeme, ako si nastaviť prvý dashboard. Je to jednoduchšie, než si myslíte!
 
 Draft:
 Skvelá otázka! V tomto návode si krok za krokom ukážeme, ako exportovať údaje do CSV. Je to rýchle a pohodlné!

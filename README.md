@@ -1,6 +1,6 @@
 # Humanizer
 
-**Make AI writing sound like you.** An editing skill for English prose.
+**Make AI writing sound like you.** An editing skill for English prose, with a Slovak overlay.
 
 [![Sponsored by cfo.ai. Meet Ari, your AI finance team. Try it free.](assets/cfo-ai.svg)](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
 
@@ -20,12 +20,12 @@ npx skills add blader/humanizer
 
 This is [feronovak/humanizer](https://github.com/feronovak/humanizer), a fork of [blader/humanizer](https://github.com/blader/humanizer) by Siqi Chen. Version `5.0.0-fn.1` is upstream 5.0.0 with these changes:
 
-- **No passive-voice pattern.** Upstream's pattern 11 is gone, so a passive sentence is left alone. The patterns run 1 to 25.
+- **No passive-voice pattern.** Upstream's pattern 11 is gone, so passive voice is no longer treated as an AI tell. The patterns run 1 to 25.
 - **No invented details.** Humanizer adds no facts, numbers, names, examples or anecdotes that aren't in the draft or supplied by you. Examples that added details are rewritten.
 - **Other languages.** A Slovak overlay in `references/language-overlay-slovak.md` maps the patterns to Slovak tells and keeps „…“ quotes exact.
 - **Mixed drafts.** `references/hybrid-input.md` tags paragraphs HUMAN, MIXED or AI so the human parts stay untouched.
 - **Transition check.** `references/transition-coherence.md` catches pronouns and connectors an edit left dangling.
-- **Vocabulary evidence.** Pattern 11 separates the focal words Kobak et al. measured from words that are ordinary English on their own, and the skill warns against reading second-language writing as AI.
+- **Vocabulary evidence.** Pattern 11 separates the focal words Kobak et al. list ("delve", "underscore", "intricate" and others) from other commonly reported tells and from words that are ordinary English on their own, and the skill warns against reading second-language writing as AI.
 
 The install commands below point at upstream. To install this fork, use `feronovak/humanizer` instead:
 
@@ -37,6 +37,8 @@ npx skills add feronovak/humanizer
 /plugin marketplace add feronovak/humanizer
 /plugin install humanizer@humanizer
 ```
+
+The fork's marketplace is also named `humanizer`, so adding it repoints an existing upstream marketplace of the same name.
 
 The `references/` folder must travel with `SKILL.md`. A manual copy needs both. See [NOTICE](NOTICE) for attribution.
 
@@ -60,7 +62,7 @@ A customer waiting on a refund wants to know when the money will show up. A frie
 |---|---|
 | An erroneous duplicate charge was refunded today. Processing may take three business days. | I’m sorry we charged you twice. We refunded the extra charge today, but it may take three business days to show up. |
 | I truly appreciate your invaluable assistance in watering the tomatoes during our absence. The first ripe one is yours. | Thanks for watering the tomatoes while we were away. The first ripe one’s yours. |
-| Offline access is a game changer, empowering you to stay productive wherever life takes you. Your changes sync automatically on reconnection. | You can now edit documents offline, and your changes sync when you reconnect. |
+| Offline access is a game changer, empowering you to stay productive wherever life takes you. Your changes sync automatically on reconnection. | You can now work offline, and your changes sync when you reconnect. |
 | Absolute cell references remain invariant when formulas are copied. | When you copy a formula, an absolute reference keeps pointing to the same cell. |
 | Great question! We're thrilled to announce that the library now opens on Sundays. I hope this helps! | The library now opens on Sundays. |
 
@@ -109,7 +111,7 @@ The sample guides rhythm, punctuation and word choice. The draft supplies the st
 
 You can also use `/humanizer` in clients that support skill shortcuts. When editing files, Humanizer reads each one in full, preserves code, data, metadata and link targets, and reports how much it covered.
 
-Humanizer adds no facts, numbers, names, examples or anecdotes beyond your draft and your instructions. If a passage needs a detail you didn’t give, it simplifies the passage or asks you.
+Humanizer adds no facts, numbers, names, examples or anecdotes beyond what your draft and you supply. If a passage needs a detail you didn’t give, it simplifies the passage or asks you.
 
 ## Installation
 
@@ -204,7 +206,7 @@ The first five are good places to start. A single word or punctuation mark tells
 
 | # | Pattern | Before | After |
 |---|---|---|---|
-| 6 | **Forced triads** | The workshop offers connection, collaboration and peer feedback. | At the workshop, other writers give you feedback. |
+| 6 | **Forced triads** | The workshop offers connection, collaboration and peer feedback. | At the workshop, other participants give you feedback. |
 | 7 | **Repeated sentence openings** | She checked the address. She checked the door number. She knocked. | She checked the address against the number on the door before she knocked. |
 | 8 | **Dashes as the universal connector** | It rained — the tent leaked — we left. | We left when the tent started leaking in the rain. |
 | 9 | **Stacked qualifiers** | It could potentially cost more if we go over 50 seats. | Once we go over 50 seats, we might have to pay more. |
@@ -215,11 +217,11 @@ The first five are good places to start. A single word or punctuation mark tells
 | # | Pattern | Before | After |
 |---|---|---|---|
 | 11 | **Overused AI words** | Let's delve into the intricate pricing landscape. Plans start at $9 per seat. | Plans start at $9 per seat. |
-| 12 | **Inflated significance** | Our second shop marks a pivotal moment for customers who used to cross town to reach us. | You used to cross town to shop with us. Now we’re opening our second shop in your neighborhood. |
+| 12 | **Inflated significance** | Our second shop marks a pivotal moment for customers who used to cross town to reach us. | You used to cross town to shop with us. Our second shop means you won’t have to. |
 | 13 | **Vague connection or association** | My association with the family bakery began at ten, folding boxes. | At ten, I folded boxes in the family bakery. |
 | 14 | **Shallow -ing phrases** | The last bus now leaves at 11:15, accommodating workers whose shifts end at 11. | If you finish work at 11, you’ve got 15 minutes to catch the last bus. It leaves at 11:15. |
 | 15 | **Sales language** | Our charming inn enjoys an unbeatable location opposite the ferry terminal. | When you step out of the ferry terminal, look across the street. That’s our inn. |
-| 16 | **Borrowed authority** | Experts say our bill is confusing. Seven of ten testers missed the due date. | We asked ten people to read the bill. Seven of them missed the due date. |
+| 16 | **Borrowed authority** | Experts say our bill is confusing. Seven of ten testers missed the due date. | Seven of ten testers missed the due date on our bill. |
 | 17 | **Avoiding is, are, and has** | The inn boasts six rooms. | The inn has six rooms. |
 
 ### D. Formatting by rule

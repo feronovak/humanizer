@@ -113,6 +113,8 @@ def reference_files(directory: Path) -> dict[Path, Path]:
 if cli_skill in expected:
     root_references = reference_files(ROOT / "references")
     cli_references = reference_files(cli_skill.parent / "references")
+    if (cli_skill.parent / "references").is_symlink():
+        raise SystemExit("Replace the skills/humanizer/references symlink with a real copy")
     if set(root_references) != set(cli_references) or any(
         cli_references[name].is_symlink()
         or cli_references[name].read_bytes() != root_references[name].read_bytes()
@@ -188,6 +190,31 @@ if missing_patterns:
         f"Point every SKILL.md section reference at a pattern from 1 to "
         f"{pattern_count}: {missing_patterns}"
     )
+
+# The references cite the same patterns, so they get the same range check, and
+# each labelled `**§N Name**` must carry the heading SKILL.md gives that number.
+for reference_path in sorted((ROOT / "references").glob("*.md")):
+    reference_text = read_package_file(reference_path)
+    where = reference_path.relative_to(ROOT)
+    bad_numbers = sorted(
+        {
+            int(number)
+            for number in re.findall(r"§([0-9]+)", reference_text)
+            if not 1 <= int(number) <= pattern_count
+        }
+    )
+    if bad_numbers:
+        raise SystemExit(
+            f"Point every {where} section reference at a pattern from 1 to "
+            f"{pattern_count}: {bad_numbers}"
+        )
+    mislabelled = [
+        f"§{number} {name!r} should be {skill_patterns[int(number)]!r}"
+        for number, name in re.findall(r"\*\*§([0-9]+) (.+?)\*\*", reference_text)
+        if skill_patterns.get(int(number)) != name
+    ]
+    if mislabelled:
+        raise SystemExit(f"Match the pattern names in {where} to SKILL.md: " + "; ".join(mislabelled))
 
 # Every word of SKILL.md is read on each use, so the budget is in words.
 skill_words = len(SKILL.split())

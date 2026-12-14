@@ -40,8 +40,8 @@ Pattern: human paragraphs have wider distribution; AI-touched paragraphs cluster
 
 Did focal-word density (SKILL.md §11) suddenly spike in this paragraph?
 
-- 0-1 focal words: probably human-written
-- 2+ focal words in one paragraph: probably AI-touched
+- 0-2 focal words: not a signal by itself; one match proves nothing
+- Three focal words in one paragraph (SKILL.md §11 list): a strong signal of AI
 
 ### 4. Specific details indicate human
 
@@ -51,7 +51,7 @@ Sentences with:
 - Anecdotes ("when we tried this in 2019…")
 - Idiosyncratic numbers ("we lost 17 customers, not 20, not 15")
 
-…are almost always human-written. AI doesn't invent specific details without prompting. Tag HUMAN unless context strongly suggests otherwise.
+…lean human, but models also add invented specifics, such as a staged weekday scene with a named bystander (SKILL.md §12). A specific that only dramatizes a result is not evidence of a human writer. Weigh this heuristic with the others.
 
 ### 5. Generic significance indicates AI
 
@@ -87,7 +87,7 @@ Input paragraph:
 
 Sentence 1 ("Q3 was rough."): **HUMAN** — terse, specific to writer's voice.
 Sentence 2 ("We lost two customers…"): **HUMAN** — specific details (two, October, 30%, one, November).
-Sentence 3 ("Despite these challenges…"): **AI** — "resilient team," "drive forward," "unwavering commitment" — three focal words in 19 words, plus formulaic "Despite these challenges" structure (§12).
+Sentence 3 ("Despite these challenges…"): **AI** — the formulaic "Despite these challenges" structure (§12), stock praise ("resilient team," "unwavering commitment to excellence") and a shallow -ing phrase ("demonstrating", §14) in 18 words. It has no §11 focal word, so vocabulary alone would not flag it.
 
 Edit: leave the first two sentences alone. The third carries no fact, so cut it rather than replace it with one the draft doesn't give.
 

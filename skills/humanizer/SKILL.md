@@ -96,7 +96,7 @@ Write only the final prose changes. Report the number of sections reviewed and n
 
 English is the default. For text in another language, load `references/language-overlay-<lang>.md` when one exists. Slovak is available at `references/language-overlay-slovak.md`. Without an overlay, treat each pattern as a hypothesis and edit less.
 
-When the user says they wrote a draft that AI then polished, or the register shifts between paragraphs, load `references/hybrid-input.md` before step 2. Tag each paragraph HUMAN, MIXED or AI. Leave HUMAN paragraphs alone.
+When the user says they wrote a draft that AI then polished, or the register shifts between paragraphs, load `references/hybrid-input.md` before step 2. Tag each paragraph HUMAN, MIXED or AI. Leave HUMAN paragraphs alone. A staged scene that only dramatizes a result (an exact time, a weekday, a named bystander) is not proof a paragraph is human: cut it, or keep it only after the user confirms it is real.
 
 After you cut, merge or move sentences, run the checklist in `references/transition-coherence.md` during step 3. It catches pronouns, connectors and lists that lost what they pointed to.
 

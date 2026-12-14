@@ -4,6 +4,7 @@
 
 First release of [feronovak/humanizer](https://github.com/feronovak/humanizer) on top of upstream 5.0.0. Differences from upstream 5.0.0:
 
+- In a partly human draft, a staged scene that only dramatizes a result (exact time, weekday, named bystander) is cut unless the user confirms it is real.
 - Removed pattern 11 (passive voice and missing subjects). Passive voice is no longer treated as an AI tell. Upstream 12–26 are now 11–25, and every § reference follows.
 - Replaced upstream's permission to add facts with a strict rule: no facts, numbers, names, examples or anecdotes that aren't in the draft or supplied by the user. Arithmetic on the draft's own figures stays allowed. Rewrote the examples that added details: §11 (baasto), the README rows for §3, §6, §11 and §24, and the spreadsheet row. §13 and §16 now name a relationship or source only when the input gives it.
 - §11 separates the focal words Kobak et al. (2024) measured from context-dependent words that count only next to another pattern.

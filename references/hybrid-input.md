@@ -1,17 +1,17 @@
 ---
 name: hybrid-input
-description: Identify human-written vs AI-touched sections before editing. Loaded by humanizer SKILL.md end of Step 1 when input is suspected hybrid.
+description: Identify human-written vs AI-touched sections before editing. Loaded by humanizer SKILL.md (Other languages and mixed drafts) before step 2 when input is suspected hybrid.
 author: F. Novak (humanizer v3.0.0)
 license: MIT
 ---
 
 # Hybrid input handling
 
-Real-world editing is rarely "100% pure AI output." Usually the input is a human draft polished by AI, a human outline filled in by AI, or a brand voice with AI elaboration. This module identifies which sections are already human (leave alone) and which are AI-touched (edit per pattern catalog).
+Real-world editing is rarely "100% pure AI output." Usually the input is a human draft polished by AI, a human outline filled in by AI, or a brand voice with AI elaboration. This module identifies which sections are already human (leave alone) and which are AI-touched (edit per the patterns in SKILL.md).
 
 ## When to run
 
-End of Step 1, if input suspected hybrid. Suspect hybrid when:
+After step 1 of How to edit and before step 2, if input is suspected hybrid. Suspect hybrid when:
 - User mentions a draft they wrote first
 - User mentions AI assistance in writing
 - The text has visibly different registers in different paragraphs
@@ -38,7 +38,7 @@ Pattern: human paragraphs have wider distribution; AI-touched paragraphs cluster
 
 ### 3. Vocabulary cluster jump
 
-Did focal-word density (from `pattern-catalog.md` #7) suddenly spike in this paragraph?
+Did focal-word density (SKILL.md §11) suddenly spike in this paragraph?
 
 - 0-1 focal words: probably human-written
 - 2+ focal words in one paragraph: probably AI-touched
@@ -69,7 +69,7 @@ Tag each paragraph (or sentence cluster) as:
 
 - **HUMAN** — leave entirely alone. Do NOT edit even if patterns match.
 - **MIXED** — apply patterns conservatively. Don't change voice; only fix concrete AI tells (vocabulary clusters, em dash overuse, chatbot artifacts).
-- **AI** — apply full pattern catalog at intensity from `context-calibration.md`.
+- **AI** — apply the patterns in SKILL.md in full.
 
 ## Rule
 
@@ -87,14 +87,13 @@ Input paragraph:
 
 Sentence 1 ("Q3 was rough."): **HUMAN** — terse, specific to writer's voice.
 Sentence 2 ("We lost two customers…"): **HUMAN** — specific details (two, October, 30%, one, November).
-Sentence 3 ("Despite these challenges…"): **AI** — "resilient team," "drive forward," "unwavering commitment" — three focal words in 19 words, plus formulaic "Despite these challenges" structure (pattern #6).
+Sentence 3 ("Despite these challenges…"): **AI** — "resilient team," "drive forward," "unwavering commitment" — three focal words in 19 words, plus formulaic "Despite these challenges" structure (§12).
 
-Edit: leave first two sentences alone; rewrite the third.
+Edit: leave the first two sentences alone. The third carries no fact, so cut it rather than replace it with one the draft doesn't give.
 
-> Q3 was rough. We lost two customers in October to a competitor that undercut us by 30%, and one in November to a product issue we caught too late. The team is regrouping for Q4.
+> Q3 was rough. We lost two customers in October to a competitor that undercut us by 30%, and one in November to a product issue we caught too late.
 
 ## What this module does NOT do
 
-- Decide overall intensity (that's `context-calibration.md`)
-- Apply patterns (that's Step 3 + `pattern-catalog.md`)
+- Apply patterns (that's SKILL.md)
 - Define what counts as "AI" beyond the heuristics above

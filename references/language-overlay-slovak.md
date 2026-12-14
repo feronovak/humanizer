@@ -1,6 +1,6 @@
 ---
 name: language-overlay-slovak
-description: Slovak-specific pattern maps, inverts, and tells. Loaded by SKILL.md Step 1 when target language is Slovak.
+description: Slovak-specific pattern maps, inverts, and tells. Loaded by SKILL.md (Other languages and mixed drafts) when the text is Slovak.
 status: heuristic (no Kobak-equivalent Slovak corpus study exists; treat as starting hypothesis)
 author: F. Novak (humanizer v2.5.0)
 extensible_to: Czech (high overlap), Polish (medium), Hungarian (low — different morphology)
@@ -8,34 +8,34 @@ extensible_to: Czech (high overlap), Polish (medium), Hungarian (low — differe
 
 # Language overlay: Slovak
 
-The default catalog is English-tuned. For Slovak text, apply with these adjustments. *(Heuristic, not corpus-validated — no equivalent of Kobak et al. exists for Slovak yet. Treat as starting hypotheses, not verdicts.)*
+The patterns in SKILL.md are English-tuned. For Slovak text, apply them with these adjustments. Pattern numbers (§) refer to SKILL.md. *(Heuristic, not corpus-validated — no equivalent of Kobak et al. exists for Slovak yet. Treat as starting hypotheses, not verdicts.)*
+
+**Quotations:** Slovak direct quotes use „…“ (low-high). Copy every quotation character by character, including its „ “ delimiters and any dash or punctuation inside it. Never convert „…“ to "…" or the reverse inside a quote.
 
 **Maps directly:**
 
-- **#1 Significance inflation** — Slovak forms: *predstavuje míľnik, znamená zlom, kľúčový moment, prelomový, výrazne formuje, neoddeliteľná súčasť, zohráva dôležitú úlohu*
-- **#3 Superficial -ing analyses** — Slovak transgressives: *zdôrazňujúc, ukazujúc, podčiarkujúc, odrážajúc, prispievajúc k*
-- **#4 Promotional language** — *pôvabný, prekrásny, jedinečný, mimoriadny, neúnavný, fascinujúci, výnimočný*
-- **#7 Vocabulary tells** (Slovak equivalents): *vyzdvihuje, podčiarkuje, predstavuje, tvorí, neúnavný, mimoriadny, kľúčový, prelomový, fascinujúci, neoceniteľný, nenahraditeľný*
-- **#8 Copula avoidance** — Slovak version replaces *je/sú* with *predstavuje, slúži ako, tvorí, znamená, zastáva úlohu*
-- **#9 Negative parallelisms** — *Nielen že..., ale aj...; Nie je to len o..., je to o...*
-- **#10 Rule of three** — maps directly
-- **#19 Chatbot artifacts** — *Dúfam, že to pomôže!, Samozrejme!, Určite!, Rád pomôžem!, Ak by ste potrebovali viac...*
-- **#22 Filler phrases** — *Je dôležité poznamenať, že...; V dnešnej dobe...; V neposlednom rade...; S cieľom dosiahnuť...*
-- **#24 Generic positive conclusions** — *Budúcnosť vyzerá sľubne; Pred nami sú vzrušujúce časy; Pokračujeme v ceste za excelentnosťou*
+- **§1 Not X but Y** — *Nielen že..., ale aj...; Nie je to len o..., je to o...*
+- **§4 Staged run-up before the point** — filler openers: *Je dôležité poznamenať, že...; V dnešnej dobe...; V neposlednom rade...; S cieľom dosiahnuť...*
+- **§6 Forced triads** — maps directly
+- **§11 Overused AI words** (Slovak equivalents): *vyzdvihuje, podčiarkuje, predstavuje, tvorí, neúnavný, mimoriadny, kľúčový, prelomový, fascinujúci, neoceniteľný, nenahraditeľný*
+- **§12 Inflated significance** — *predstavuje míľnik, znamená zlom, kľúčový moment, prelomový, výrazne formuje, neoddeliteľná súčasť, zohráva dôležitú úlohu*; upbeat closing predictions: *Budúcnosť vyzerá sľubne; Pred nami sú vzrušujúce časy; Pokračujeme v ceste za excelentnosťou*
+- **§14 Shallow -ing phrases** — Slovak transgressives: *zdôrazňujúc, ukazujúc, podčiarkujúc, odrážajúc, prispievajúc k*
+- **§15 Sales language** — *pôvabný, prekrásny, jedinečný, mimoriadny, neúnavný, fascinujúci, výnimočný*
+- **§17 Avoiding is, are, and has** — Slovak replaces *je/sú/má* with *predstavuje, slúži ako, tvorí, znamená, zastáva úlohu*
+- **§21 Chatbot residue** — *Dúfam, že to pomôže!, Samozrejme!, Určite!, Rád pomôžem!, Ak by ste potrebovali viac...*
 
 **Does not map / inverts:**
 
-- **#16 Title case in headings** — Slovak uses sentence case by default. AI-generated title case (*"Strategické Rokovania A Globálne Partnerstvá"*) is even more obvious as a tell than in English.
-- **#18 Curly quotes** — Slovak convention is „bottom-top" („...") not "...". Straight quotes are the AI tell here, not curly ones.
-- **#13 Em dashes** — used in Slovak (pomlčka) but historically less frequently than English. Same overuse pattern applies; trigger threshold is lower.
+- **§19 Decorative headings** — Slovak uses sentence case by default. AI-generated title case (*"Strategické Rokovania A Globálne Partnerstvá"*) is an even stronger tell than in English.
+- **§20 Curly quotation marks** — in new Slovak prose, „…“ is the convention and straight "…" is the tell, not curly marks. Existing quotations stay exactly as written (see Quotations above).
+- **§8 Dashes** — the dash (pomlčka) is used in Slovak, but historically less often than in English. The same overuse pattern applies; the trigger threshold is lower.
 
-**Slovak-specific tells (not in main catalog):**
+**Slovak-specific tells (not in SKILL.md):**
 
-- **Conjunction overload at paragraph starts** — *Navyše, Zároveň, Okrem toho, Taktiež, Avšak* opening every other paragraph
-- **Genitive noun stacking** — *transformácia digitalizácie procesov modernizácie verejnej správy* (chain of four+ genitives = AI signature)
-- **Passive-overuse with *byť* + past participle** — *bolo zaznamenané, bolo zistené, bolo poukázané na...* in contexts where active voice fits
+- **Conjunction overload at paragraph starts** — *Navyše, Zároveň, Okrem toho, Taktiež, Avšak* opening every other paragraph or sentence. Remove the connector or merge the paragraphs; keep every fact they carried.
+- **Genitive noun stacking** — *transformácia digitalizácie procesov modernizácie verejnej správy* (a chain of four or more genitives is an AI signature)
 - **Anglicism leak in formal text** — *implementácia, optimalizácia, leverage-ovať, deliverable* where native Slovak verbs exist (*zaviesť, vyladiť, využiť*)
 
-**For Czech / Polish / Hungarian:** the Slovak overlay is a reasonable starting hypothesis for Czech (similar morphology, same Central European register tells). Polish and Hungarian need their own work — copula behavior, case systems, and conjunction patterns differ enough that direct mapping will misfire.
+**Register:** a persona or brand that writes deliberately polished, upbeat prose keeps that register. Fix concrete tells (chatbot residue, stacked connectors, inflated significance); don't flatten the voice into casual prose.
 
----
+**For Czech / Polish / Hungarian:** the Slovak overlay is a reasonable starting hypothesis for Czech (similar morphology, same Central European register tells). Polish and Hungarian need their own work — copula behavior, case systems, and conjunction patterns differ enough that direct mapping will misfire.

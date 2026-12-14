@@ -5,38 +5,35 @@ This skill is a fork of blader/humanizer (MIT licensed, Copyright (c) 2025
 Siqi Chen) extended with original work by Fero Novak.
 
 Upstream:        https://github.com/blader/humanizer
+Fork:            https://github.com/feronovak/humanizer
 Fork started:    2026-05-14
-Current version: 3.0.0
+Current version: 5.0.0-fn.1 (based on upstream 5.0.0)
 
 
-Pattern catalog source (references/pattern-catalog.md):
--------------------------------------------------------
+Upstream work (blader/humanizer 5.0.0):
+---------------------------------------
 
-- Patterns 1-24: blader/humanizer, ultimately derived from Wikipedia's
-  "Signs of AI writing" page (WikiProject AI Cleanup, CC BY-SA).
-- Pattern 7 (AI vocabulary) refined in humanizer v2.4.0 by F. Novak —
-  research-validated vs context-dependent split based on Kobak et al. 2024.
-- Pattern 25 (Uniform Sentence Rhythm) added in humanizer v2.4.0 by F. Novak,
-  grounded in Computational Linguistics 2025 survey.
-- Removed in v2.4.0: original pattern 25 "Hyphenated Word Pair Overuse"
-  (no empirical support; produced grammatically worse output).
+- SKILL.md structure, editing instructions and the pattern catalog, derived
+  from Wikipedia's "Signs of AI writing" page (WikiProject AI Cleanup,
+  CC BY-SA) and edits to real drafts.
+- README.md, AGENTS.md, plugin manifests, package.json, agents/, assets/,
+  scripts/validate-package.py and tests/edits.md.
 
 
-Original work by F. Novak (MIT licensed, included in this repository):
-----------------------------------------------------------------------
+Fork changes by F. Novak (MIT licensed, included in this repository):
+---------------------------------------------------------------------
 
-- SKILL.md orchestrator (v3.0.0 workflow design)
-- references/transition-coherence.md
-- references/soul-toolkit.md
-- references/context-calibration.md
-- references/hybrid-input.md
-- references/detector-lens.md
+- Removed upstream pattern 11 (passive voice) and renumbered the rest.
+- Strict no-invention rule replacing upstream's permission to add facts.
+- Pattern 11 (overused AI words): focal vs context-dependent split based on
+  Kobak et al. 2024.
+- "Other languages and mixed drafts" section in SKILL.md, including the
+  caution against reading second-language writing as AI.
 - references/language-overlay-slovak.md
-- "What research shows" section in SKILL.md
-- Over-edit gate (Step 0)
-- Voice-ID step (Step 2) with bidirectional ESL awareness
-- Two-pass cap (Step 7) preventing homogenization spiral
-- Modular architecture (orchestrator + references) replacing v2.x monolith
+- references/hybrid-input.md
+- references/transition-coherence.md
+- Validator checks for the fork version suffix and the references mirror.
+- Slovak, no-invention and passive cases in tests/edits.md.
 
 
 Research sources cited:
@@ -51,12 +48,6 @@ Research sources cited:
 - Wu, J., Yang, S., Zhan, R., Yuan, Y., Chao, L. S., & Wong, D. F. (2025).
   "A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future
   Directions." Computational Linguistics 51(1), MIT Press.
-- Muñoz-Ortiz, A., Gómez-Rodríguez, C., & Vilares, D.
-  "Contrasting Linguistic Patterns in Human and LLM-Generated News Text."
-  PMC11422446.
-- "Delving Into PubMed Records: How AI-Influenced Vocabulary has Transformed
-  Medical Writing since ChatGPT." Perspectives on Medical Education, 2024.
-- Freeburg (2025). "Em dash frequency analysis across GPT model generations." [blog research, reported via McGill OSS 2025; no formal publication identifier]
 
 
 License:

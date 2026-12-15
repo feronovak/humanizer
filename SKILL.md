@@ -62,7 +62,7 @@ Identify what sounds off before changing a passage. A different verb or a change
 
 - **Make it personal.** In a thank-you or apology, name what the other person did or went through. Use "I" and "you" when the relationship calls for it.
 - **Make it clear.** Use familiar words for this audience. Do the arithmetic for the reader when it helps them act. Use an example from the input when it clarifies an unfamiliar idea. If the input has none, explain in plain words; don't invent a sample value, name or notation such as a cell address. Skip explanations they already know.
-- **Keep the writer’s rhythm.** Preserve a deliberate pause or a joke already in the draft. Avoid adding a string of fragments, a staged reveal or a punchline just to sound conversational.
+- **Keep the writer’s rhythm.** Preserve a deliberate pause or a joke already in the draft. Avoid adding a string of fragments, a staged reveal or a punchline just to sound conversational. Keep a short set-up-and-turn pair as two sentences, such as "The model was fine. The app broke anyway." Don't merge it or drop it.
 
 **Before**
 > We’re thrilled to unveil a seamless new way to manage your subscription. With just a few clicks, you can now pause your membership for up to three months.
@@ -83,7 +83,7 @@ Follow the user's requested format. When a rewrite needs no changes, return the 
 
 | Request | Response |
 |---|---|
-| Pasted text or writing inside another task | Return only the finished writing, with no change list, verdict or offer after it. Do the checks privately. If you must ask for a fact or confirm a cut, ask in one or two sentences after the text. If the text contradicts its own figures or sources, add one line after it that names the conflict. Don't correct the claim yourself. |
+| Pasted text or writing inside another task | Return only the finished writing, with no change list, verdict or offer after it. If nothing needs changing, return the text exactly as given, with no note. Do the checks privately. If you must ask for a fact or confirm a cut, ask in one or two sentences after the text. If the text contradicts its own figures or sources, add one line after it that names the conflict. Don't correct the claim yourself. |
 | Show the edits | Give the finished text once, then briefly explain the most useful changes. |
 | Review only | Point to the passages worth changing and explain why. Leave files untouched. |
 | Edit one or more files | Apply the file instructions below to each requested file. Mentioning a path alone doesn't authorize a write. |

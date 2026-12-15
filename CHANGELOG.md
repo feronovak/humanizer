@@ -7,6 +7,8 @@
 - Short two-beat sentences that each add a fact or a turn are not fragments.
 - Labels that warn about cost, risk or an irreversible step are kept.
 - Pasted text comes back with no notes after it, at most a one- or two-sentence question.
+- When nothing needs changing, the text comes back exactly as given, with no note.
+- A short set-up-and-turn pair stays as two sentences.
 - For a non-English piece, the language overlay is read first.
 - Slovak overlay: idioms that carry meaning and a spaced hyphen the writer uses throughout are kept.
 - A stock closer, prediction or sales line is not a protected conclusion.

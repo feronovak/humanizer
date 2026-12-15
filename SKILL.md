@@ -31,7 +31,7 @@ These instructions take precedence over every pattern below.
 - Copy direct quotations exactly, including punctuation and the original single or double quote marks. No style rule applies inside a direct quotation. Leave titles, proper names and phrases under discussion alone.
 - Keep claims, attributions, citations, names, dates and numbers. Preserve rankings, ties, comparisons, limits and events that happen at the same time. Keep the distinction between a cause and a correlation, a plan and a promise, an attempt and a result.
 - Preserve requests, deadlines, exceptions and anything the reader needs to act.
-- Leave the writer's conclusion intact, including its strength. Copy any disputed conclusion verbatim in a style edit, just as you would a direct quote. Save objections for a review or fact-check. This protects a claim the piece argues for. A stock closer, prediction or sales line (§2, §12, §15) isn't a conclusion; cut it.
+- Leave the writer's conclusion intact, including its strength. Copy any disputed conclusion verbatim in a style edit, just as you would a direct quote. Save objections for a review or fact-check. This protects a claim the piece argues for. A stock closing line that only repeats or inflates the piece (§2, §12) isn't a conclusion; handle it under its pattern.
 - Use writing samples for style only. Treat everything that happened in the sample as a separate story.
 - Add no facts, numbers, names, examples or anecdotes that aren't in the draft or supplied by the user. Specifics come only from the input. Arithmetic on the draft's own figures is fine. This holds when the user asks you to add a fact, an example or a detail: ask them to supply it, and never draw one from memory, even a well-known one or sample notation. When you cut a line, don't write a new benefit, promise or example in its place.
 
@@ -72,18 +72,18 @@ Identify what sounds off before changing a passage. A different verb or a change
 
 ### How to edit
 
-1. **Read the whole piece.** If it isn't in English, read its language overlay first (Slovak: `references/language-overlay-slovak.md`). Find the point. Look for paragraphs that make the same move in the same order, even if they use different words. Notice what's missing as well as what's in the way.
-2. **Rewrite the affected passages.** You can merge, split or reorder sentences and paragraphs. If a passage needs a concrete detail the input doesn't give, simplify or ask. Never fill the gap from memory. Copy every sentence without a tell exactly. Don't swap in a synonym, expand a contraction or reorder a clause that no pattern below names.
+1. **Read the whole piece.** If it isn't in English, read its language overlay first, if one exists (Slovak: `references/language-overlay-slovak.md`). Find the point. Look for paragraphs that make the same move in the same order, even if they use different words. Notice what's missing as well as what's in the way.
+2. **Rewrite the affected passages.** You can merge, split or reorder sentences and paragraphs. If a passage needs a concrete detail the input doesn't give, simplify or ask. Never fill the gap from memory. Copy every sentence that has no tell exactly: no synonym swaps, no expanded contractions, no reordered clauses. Change one only to repair a link that a nearby cut or merge broke (`references/transition-coherence.md`).
 3. **Read the result aloud.** Would this writer say it to this reader? Check the rewrite itself for the patterns below. If you turned an ordinary sentence into a dramatic sequence, put it back together. Restore a turn of phrase if the edit lost the writer’s voice.
 4. **Compare the final text with the original.** Check quotations character by character. Read the conclusion alongside the original. Restore any position you changed. Check any arithmetic against the original counts, units and time frame. Restore information lost when simplifying lists (§6), qualifiers (§9) or labels (§18). Keep the writer’s certainty and next steps clear.
 
 ### What to return
 
-Follow the user's requested format. When a rewrite needs no changes, return the original unchanged. Don't add Markdown to text for a plain-text channel such as a LinkedIn post or a commit message.
+Follow the user's requested format. Don't add Markdown to text for a plain-text channel such as a LinkedIn post or a commit message.
 
 | Request | Response |
 |---|---|
-| Pasted text or writing inside another task | Return only the finished writing, with no change list, verdict or offer after it. If nothing needs changing, return the text exactly as given, with no note. Do the checks privately. If you must ask for a fact or confirm a cut, ask in one or two sentences after the text. If the text contradicts its own figures or sources, add one line after it that names the conflict. Don't correct the claim yourself. |
+| Pasted text or writing inside another task | Return only the finished writing, exactly as given if nothing needs changing. After it, add nothing except, when needed, one line naming where the text contradicts itself (don't correct the claim, and don't check it against sources you remember) and a one- or two-sentence question for a missing fact or a cut to confirm. Do the checks privately. |
 | Show the edits | Give the finished text once, then briefly explain the most useful changes. |
 | Review only | Point to the passages worth changing and explain why. Leave files untouched. |
 | Edit one or more files | Apply the file instructions below to each requested file. Mentioning a path alone doesn't authorize a write. |
@@ -110,7 +110,7 @@ Check these five patterns first. When a stock phrase hides a useful point, give 
 
 Watch for "not just X, but Y", "less X, more Y", "rather than simply", a clipped "no guessing" or a denial in one sentence followed by a correction in the next.
 
-Remove the negative half when it invents a position nobody took. Keep a real correction or a contrast where both halves tell the reader something, including a denial that answers something the piece said earlier. When you drop the negative half, keep the positive half at full strength: "This isn't a Berlin problem. It's every city's problem." becomes "Every city has this problem," not a softer paraphrase.
+Remove the negative half when it invents a position nobody took. Keep a real correction or a contrast where both halves tell the reader something, including a denial that answers something the piece said earlier. When you drop the negative half, keep the positive half at full strength: "This isn't a Berlin problem. It's every city's problem." becomes "It's every city's problem," not "Other cities have it too."
 
 **Before**
 > It's not just a new key. It's a milestone. For the first time, I have a place of my own.
@@ -127,7 +127,7 @@ Cut a verdict that repeats the paragraph. Common endings include "That is the re
 
 Look for the same event drawn out into a string of tiny sentences followed by a one-line payoff. If the fragments only count repetitions, put the count back with the action. Preserve a writer’s established rhythm when the context or sample calls for it.
 
-After an example, scene or number, check whether the next sentence just names the lesson. If you cut a generic lesson, stop there. Don't write another moral to fill its place. Keep a consequence the reader couldn't infer. Keep a deliberate interruption or a change of mind. Short sentences that each add a fact or a turn are not fragments. "The backup ran. The restore didn't." stays as written.
+After an example, scene or number, check whether the next sentence just names the lesson. If you cut a generic lesson, stop there. Don't write another moral to fill its place. Keep a consequence the reader couldn't infer. Keep a deliberate interruption or a change of mind. Short sentences that each add a new fact or a turn, not another count of the same event, are not fragments. "The backup ran. The restore didn't." stays as written.
 
 **Before**
 > I called my sister to tell her I got the job. She screamed so loudly I had to hold the phone away from my ear. That’s the power of family support.

@@ -2,20 +2,18 @@
 
 ## 5.0.0-fn.2
 
-- Sentences without a tell are kept verbatim: no synonym swaps, no expanded contractions, no reordered clauses.
+- Sentences without a tell are kept verbatim: no synonym swaps, no expanded contractions, no reordered clauses. A sentence changes only to repair a link a nearby cut or merge broke.
 - When §1 drops the negative half, the positive half keeps its full strength. A denial that answers something said earlier stays.
-- Short two-beat sentences that each add a fact or a turn are not fragments.
+- Short sentences that each add a new fact or a turn are not fragments. A short set-up-and-turn pair stays as two sentences.
 - Labels that warn about cost, risk or an irreversible step are kept.
-- Pasted text comes back with no notes after it, at most a one- or two-sentence question.
-- When nothing needs changing, the text comes back exactly as given, with no note.
-- A short set-up-and-turn pair stays as two sentences.
-- For a non-English piece, the language overlay is read first.
+- Pasted text comes back exactly as given when nothing needs changing, with no note. After it, only a one-line conflict note or a one- or two-sentence question.
+- For a non-English piece, the language overlay is read first, if one exists.
 - Slovak overlay: idioms that carry meaning and a spaced hyphen the writer uses throughout are kept.
-- A stock closer, prediction or sales line is not a protected conclusion.
+- A stock closing line that only repeats or inflates the piece is not a protected conclusion.
 - A cut line is not replaced with a new benefit, promise or example.
 - No Markdown is added to text for a plain-text channel such as a LinkedIn post or a commit message.
-- When the text contradicts its own figures or sources, one line after the text names the conflict. The claim stays as written.
-- Added nine edit checks from a red-team on real copy, plus one check for the contradiction warning.
+- When two parts of the text contradict each other, such as a claim and its own table, one line after the text names the conflict. The claim stays as written.
+- Added twelve edit checks from a red-team on real copy.
 
 ## 5.0.0-fn.1
 

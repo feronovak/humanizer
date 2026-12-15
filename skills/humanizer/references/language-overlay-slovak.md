@@ -28,7 +28,7 @@ The patterns in SKILL.md are English-tuned. For Slovak text, apply them with the
 
 - **§19 Decorative headings** — Slovak uses sentence case by default. AI-generated title case (*"Strategické Rokovania A Globálne Partnerstvá"*) is an even stronger tell than in English.
 - **§20 Curly quotation marks** — in new Slovak prose, „…“ is the convention and straight "…" is the tell, not curly marks. English curly quotes “…” in Slovak text are a tell too. Existing quotations stay exactly as written (see Quotations above).
-- **§8 Dashes as the universal connector** — Slovak uses a spaced en dash " – ", so an em dash "—" is a typographic tell. The same overuse pattern applies to the dash as a universal connector. A spaced hyphen " - " that the writer uses throughout is their style; leave it.
+- **§8 Dashes as the universal connector** — Slovak uses a spaced en dash " – ", so an em dash "—" is a typographic tell. The same overuse pattern applies to the dash as a universal connector. A spaced hyphen " - " that the writer uses throughout is their dash style: don't convert it. The overuse check still applies.
 
 **Slovak-specific tells (not in SKILL.md):**
 

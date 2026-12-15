@@ -25,6 +25,7 @@ This is [feronovak/humanizer](https://github.com/feronovak/humanizer), a fork of
 - **Other languages.** A Slovak overlay in `references/language-overlay-slovak.md` maps the patterns to Slovak tells and keeps „…“ quotes exact.
 - **Mixed drafts.** `references/hybrid-input.md` tags paragraphs HUMAN, MIXED or AI so the human parts stay untouched.
 - **Transition check.** `references/transition-coherence.md` catches pronouns and connectors an edit left dangling.
+- **Self-contradictions.** Pasted text comes back with no notes. If the text contradicts itself, such as a claim and its own table, one line after it names the conflict and the claim stays as written.
 - **Vocabulary evidence.** Pattern 11 separates the focal words Kobak et al. list ("delve", "underscore", "intricate" and others) from other commonly reported tells and from words that are ordinary English on their own, and the skill warns against reading second-language writing as AI.
 
 The install commands below point at upstream. To install this fork, use `feronovak/humanizer` instead:
@@ -104,7 +105,7 @@ The sample guides rhythm, punctuation and word choice. The draft supplies the st
 
 | What you want | What to ask |
 |---|---|
-| Just the rewrite | `Humanize this:` followed by the text |
+| Just the rewrite | `Humanize this:` followed by the text. The text comes back with no notes, plus one line if it contradicts itself. |
 | The rewrite and a short explanation | `Humanize this and show the edits.` |
 | Feedback only | `Review this for AI writing patterns. Don't rewrite it.` |
 | A file edit | `Humanize the prose in docs/launch-post.md.` |

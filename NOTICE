@@ -34,6 +34,7 @@ Fork changes by F. Novak (MIT licensed, included in this repository):
 - references/transition-coherence.md
 - Validator checks for the fork version suffix and the references mirror.
 - Slovak, no-invention and passive cases in tests/edits.md.
+- Editing rules and edit checks from a red-team on real copy.
 
 
 Research sources cited:

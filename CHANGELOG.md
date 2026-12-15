@@ -1,5 +1,20 @@
 # Changelog
 
+## 5.0.0-fn.2
+
+- Sentences without a tell are kept verbatim: no synonym swaps, no expanded contractions, no reordered clauses.
+- When §1 drops the negative half, the positive half keeps its full strength. A denial that answers something said earlier stays.
+- Short two-beat sentences that each add a fact or a turn are not fragments.
+- Labels that warn about cost, risk or an irreversible step are kept.
+- Pasted text comes back with no notes after it, at most a one- or two-sentence question.
+- For a non-English piece, the language overlay is read first.
+- Slovak overlay: idioms that carry meaning and a spaced hyphen the writer uses throughout are kept.
+- A stock closer, prediction or sales line is not a protected conclusion.
+- A cut line is not replaced with a new benefit, promise or example.
+- No Markdown is added to text for a plain-text channel such as a LinkedIn post or a commit message.
+- When the text contradicts its own figures or sources, one line after the text names the conflict. The claim stays as written.
+- Added nine edit checks from a red-team on real copy, plus one check for the contradiction warning.
+
 ## 5.0.0-fn.1
 
 First release of [feronovak/humanizer](https://github.com/feronovak/humanizer) on top of upstream 5.0.0. Differences from upstream 5.0.0:

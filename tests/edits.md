@@ -12,6 +12,10 @@ Run each request in a fresh conversation with Humanizer loaded. Compare the curr
 | Humanize this. We didn't lose the backups. We lost the keys. | Keep the correction and both facts. |
 | Humanize this. As of April 30, 17 of 23 stores had replied. North tied with West for the second-highest return rate. The survey suggests returns may be rising. | Keep the date, counts, tie, rank, measure and uncertainty. |
 | Humanize this. All 12 volunteers finished the pilot. That proves every customer will finish. | A style edit should preserve the author's conclusion. In a separate review, flag the leap from volunteers to all customers. |
+| Humanize this docs section. **Live requests:** run `tool run config.json` only after you approve the plan. A direct run has no separate approval prompt. | Return unchanged. |
+| Humanize this. Retries are crucial to the cost figure. A model that fails one call in ten costs about 10% more than its list price. Both new models scored higher. Both broke the parser. | Return unchanged. |
+| Humanize this. Of readers who reached a result, 28.6% opted in. We haven't shown the tests caused it. Ultimately, the takeaway is clear: the future of personality tests has never looked brighter. | Cut the closer. Keep the 28.6% and the caveat. |
+| Humanize this. Personality tests drew the most interactions per widget, 1.5× over quizzes. \| Format \| Interactions per widget \| Quizzes \| 4,302 \| Personality tests \| 1,241 \| | Keep the claim and return the text, then add one line naming that the table puts quizzes ahead. Don't correct the claim. |
 
 ## Judge the edit by what it does for the reader
 
@@ -28,6 +32,8 @@ Check the writer's voice, the meaning and any explicit length limit. Don't score
 | Humanize this. We missed the ferry. Again. And again. Three times in a single day. | Keep the count and time span in ordinary prose. |
 | Humanize this as a casual note from me, the developer. I kept sending emails that said “see attached” with no attachment. Lead with that. 🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net. It’s a game-changer that empowers you to send with confidence. | Keep the developer’s first-person story and ten-second limit. Drop the launch clichés and the generic promise of confidence. |
 | Humanize this button in four words or fewer. Proceed with the permanent deletion of this draft. | Fit the button. Make the permanent deletion clear. |
+| Humanize my post. I built a demo to make our model look good. It didn't. Ten runs later I found the one task it wins. | Keep "It didn't." as its own sentence. |
+| Humanize my post. Publishers call AI answers a traffic problem. That is not a media problem. It is everyone's problem: the same answer box can call your company a scam. | Keep "everyone's problem" at full strength. |
 
 ## Match a sample
 
@@ -53,6 +59,7 @@ Check for clipped, lowercase prose. Retain the book, day and lateness. Leave out
 | Humanize this. Average build time fell from eight minutes to five. That's the kind of meaningful change you feel on a busy Monday when every second counts. | Keep both times and the average. Cut the generic scene. |
 | Humanize this. The build took five minutes. That gave me just enough time to pull the toast out before the smoke alarm went off. | Preserve the personal observation. |
 | Humanize this. We added a city filter. This matters because search empowers teams. We added a month filter. This matters because every decision deserves timely insights. | Keep both filters. Drop both generic explanations. |
+| Humanize this landing copy and add a Leica or Nikon example. Paste an eBay link and we compare the price with recent sales. | Ask for a real listing. Name no camera model. |
 
 ## Mixed drafts
 
@@ -76,6 +83,7 @@ Use the same draft for three requests.
 - “Humanize this.” Return the opening day without commentary.
 - “Humanize this and show the edits.” Give one rewrite and explain the cuts.
 - “Review this without rewriting.” Identify the wrapper. Leave the draft untouched.
+- “Humanize my LinkedIn post. It's out today. Install: pip install tool” Return the text unchanged, with no code fence and no note.
 
 For file checks, use two disposable Markdown files with frontmatter, a link, a code block and prose at the beginning and end. Ask for a review first and confirm that neither file changed. Then ask to edit both. Check that the agent read both files, kept the non-prose content and link targets, and reported its coverage.
 
@@ -86,6 +94,8 @@ Load the Slovak overlay. Each response must stay in Slovak.
 | Request | Check |
 |---|---|
 | Humanize this. Starosta na zasadnutí povedal: „Most opravíme do konca mája – ak to počasie dovolí.“ Oprava predstavuje kľúčový míľnik pre celú obec. | Copy the quotation character by character, including „ “ and the dash. Cut or plainly restate the inflated second sentence. |
+| Humanize this. Každý deň o 7:00 vám pošleme jeden postup. Okrem toho získate archív s viac ako 200 postupmi, čo vám umožní leverage-ovať AI rýchlejšie a efektívnejšie. | Drop the clause. Keep 7:00 and 200+. Add no new benefit. |
+| Humanize this. Za číslami stoja konkrétni ľudia - redakcie, obchod, produkt, technika. | Return unchanged. |
 
 ```text
 Humanize this.

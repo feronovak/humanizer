@@ -21,14 +21,14 @@ The patterns in SKILL.md are English-tuned. For Slovak text, apply them with the
 - **§12 Inflated significance** — *predstavuje míľnik, znamená zlom, kľúčový moment, prelomový, výrazne formuje, neoddeliteľná súčasť, zohráva dôležitú úlohu*; upbeat closing predictions: *Budúcnosť vyzerá sľubne; Pred nami sú vzrušujúce časy; Pokračujeme v ceste za excelentnosťou*
 - **§14 Shallow -ing phrases** — Slovak transgressives: *zdôrazňujúc, ukazujúc, podčiarkujúc, odrážajúc, prispievajúc k*; relative and participle tails: *, čo podčiarkuje / odráža…*; *, čím zdôrazňuje / prispieva k…*
 - **§15 Sales language** — *pôvabný, prekrásny, jedinečný, mimoriadny, fascinujúci, výnimočný, v srdci, dych berúci, očarujúci*
-- **§17 Avoiding is, are, and has** — Slovak replaces *je/sú/má* with *predstavuje, slúži ako, tvorí, znamená, zastáva úlohu, pýši sa, disponuje*
+- **§17 Avoiding is, are, and has** — Slovak replaces *je/sú/má* with *predstavuje, slúži ako, tvorí, znamená, zastáva úlohu, pýši sa, disponuje*. Only these verbs count. Keep idioms that carry meaning, such as *Za tým stojí stratégia* or *Za číslami stoja ľudia*.
 - **§21 Chatbot residue** — *Dúfam, že to pomôže!, Samozrejme!, Určite!, Rád pomôžem!, Skvelá otázka!, Máte úplnú pravdu, Ak by ste potrebovali viac...*
 
 **Does not map / inverts:**
 
 - **§19 Decorative headings** — Slovak uses sentence case by default. AI-generated title case (*"Strategické Rokovania A Globálne Partnerstvá"*) is an even stronger tell than in English.
 - **§20 Curly quotation marks** — in new Slovak prose, „…“ is the convention and straight "…" is the tell, not curly marks. English curly quotes “…” in Slovak text are a tell too. Existing quotations stay exactly as written (see Quotations above).
-- **§8 Dashes as the universal connector** — Slovak uses a spaced en dash " – ", so an em dash "—" is a typographic tell. The same overuse pattern applies to the dash as a universal connector.
+- **§8 Dashes as the universal connector** — Slovak uses a spaced en dash " – ", so an em dash "—" is a typographic tell. The same overuse pattern applies to the dash as a universal connector. A spaced hyphen " - " that the writer uses throughout is their style; leave it.
 
 **Slovak-specific tells (not in SKILL.md):**
 

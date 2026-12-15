@@ -18,7 +18,7 @@ npx skills add blader/humanizer
 
 ## This fork
 
-This is [feronovak/humanizer](https://github.com/feronovak/humanizer), a fork of [blader/humanizer](https://github.com/blader/humanizer) by Siqi Chen. Version `5.0.0-fn.1` is upstream 5.0.0 with these changes:
+This is [feronovak/humanizer](https://github.com/feronovak/humanizer), a fork of [blader/humanizer](https://github.com/blader/humanizer) by Siqi Chen. Version `5.0.0-fn.2` is upstream 5.0.0 with these changes:
 
 - **No passive-voice pattern.** Upstream's pattern 11 is gone, so passive voice is no longer treated as an AI tell. The patterns run 1 to 25.
 - **No invented details.** Humanizer adds no facts, numbers, names, examples or anecdotes that aren't in the draft or supplied by you. Examples that added details are rewritten.
